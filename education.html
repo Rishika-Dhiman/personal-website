@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website | Education</title>
+    <link rel="stylesheet" href="educationstyle.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="toggle.css">
+</head>
+<body>
+    <script src="education.js"></script>
+    <header>
+        <p id="headermessage"><a href="home.html"><img src="favicon-32x32.png" alt="favicon-32x32"></a>
+            <button id="toggle" onclick="changemode()"><img src="nightday-modified.png" alt="nightday" id="nightday"><img src="nightnight-modified.png" alt="nightnight" id="nightnight"></button>
+        </p>
+        <div id="navbar">
+            <a href="">Contact</a>
+            <a href="hobbies.html">Hobbies</a>
+            <a href="">Achievements</a>
+            <a href="education.html">Education</a>
+            <a href="home.html">Home</a>
+        </div>
+    </header>
+    <h1>Education</h1>
+    <table style="width: 90%;" border="1">
+        <tr>
+            <th style="width: 5%;"></th>
+            <th style="width: 10%;">#</th>
+            <th style="width: 55%;">Name</th>
+            <th style="width: 13%;">Grade</th>
+            <th>Years</th>
+        </tr>
+        <tr id="riitb">
+            <td><button class="button" onclick="dropdown('riitb')">></button></td>
+            <td>1</td>
+            <td>Indian Institute of Technology Bombay</td>
+            <td></td>
+        </tr>
+        <tr id="raia">
+            <td><button class="button" onclick="dropdown('raia')">></button></td>
+            <td>2</td>
+            <td>Aakash Istitute Aligarh</td>
+            <td></td>
+        </tr>
+        <tr id="rsfs">
+            <td><button class="button" onclick="dropdown('rsfs')">></button></td>
+            <td>3</td>
+            <td>St. Fidelis Sr. Sec. School Aligarh</td>
+            <td>UKG-10th</td>
+            <td>2011-2022</td>
+        </tr>
+        <tr id="rhis">
+            <td><button class="button" onclick="dropdown('rhis')">></button></td>
+            <td>4</td>
+            <td>Heritage International School, Aligarh</td>
+            <td></td>
+        </tr>
+        <tr id="riies">
+            <td><button class="button" onclick="dropdown('riies')">></button></td>
+            <td>5</td>
+            <td>Ingraham Institute English School, Kasimpur</td>
+            <td></td>
+        </tr>
+    </table>
+    <table>
+        <tr class="hidden" id="iitb">
+            <td style="text-align: center; vertical-align: top;"><button class="button" onclick="dropdown('riitb')">></button></td>
+            <td colspan="4">
+                <h2>Indian Institute of Technology Bombay</h2>
+                <p>Lorem ipsum dolor sit, ames nobis necessitatibus. Dolore, reiciendis reprehenderit!
+                    <img src="" alt="iitbmain" style="height:200px; width: 200px;">
+                </p>
+            </td>
+        </tr>
+        <tr class="hidden" id="aia">
+            <td style="text-align: center; vertical-align: top;"><button class="button" onclick="dropdown('raia')">></button></td>
+            <td colspan="4">
+                <h2>Aakash Institute Aligarh</h2>
+                <p>Lorem ipsum dolor sit, ames nobis necessitatibus. Dolore, reiciendis reprehenderit!</p>
+            </td>
+        </tr>
+        <tr class="hidden" id="sfs">
+            <td style="text-align: center; vertical-align: top;"><button class="button" onclick="dropdown('rsfs')">></button></td>
+            <td colspan="4">
+                <h2>St. Fidelis Sr. Sec. School, Aligarh</h2>
+                <p>Lorem ipsum dolor sit, ames nobis necessitatibus. Dolore, reiciendis reprehenderit!</p>
+            </td>
+        </tr>
+        <tr class="hidden" id="his">
+            <td style="text-align: center; vertical-align: top;"><button class="button" onclick="dropdown('rhis')">></button></td>
+            <td colspan="4">
+                <h2>Heritage International School, Aligarh</h2>
+                <p>Lorem ipsum dolor sit, ames nobis necessitatibus. Dolore, reiciendis reprehenderit!</p>
+            </td>
+        </tr>
+        <tr class="hidden" id="iies">
+            <td style="text-align: center; vertical-align: top;"><button class="button" onclick="dropdown('riies')">></button></td>
+            <td colspan="4">
+                <h2>Ingraham Institute English School, Kasimpur</h2>
+                <p>Lorem ipsum dolor sit, ames nobis necessitatibus. Dolore, reiciendis reprehenderit!</p>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

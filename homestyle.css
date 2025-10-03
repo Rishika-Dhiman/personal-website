@@ -1,0 +1,101 @@
+header{
+    margin: 0;
+    margin-top: 5px;
+}
+body{
+    margin: 0;
+    padding: 0;
+    height:100%;
+    overflow: hidden;
+    color: rgb(168, 173, 173);
+}
+.background{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('bg3.png');
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    animation: zoomin 2s ease-out forwards;
+}
+@keyframes zoomin{
+    0% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+#headermessage{
+    /* background-color: rgb(20, 20, 20); */
+    color: rgb(172, 94, 161);
+    /* text-align: center; */
+    padding-top: 0.5%;
+    padding-bottom: 0.5%;
+    font-size: 39px;
+    margin: 0;
+}
+#headermessage a{
+    display: inline-block;
+}
+#favicon{
+    display: inline-block;
+    margin-left: 40px;
+}
+#toggle{
+    display: inline-block;
+    border:none;
+    background: none;
+    padding: 0;
+}
+#navbar{
+    float: inline-end;
+    overflow: hidden;
+    /* background-color: rgb(23, 22, 22); */
+    /* margin-top: 1px; */
+    list-style-type: none;
+    /* width: 100%; */
+}
+#navbar a{
+    float: right;
+    display: block;
+    color: rgb(206, 214, 214);
+    text-decoration: none;
+    font-size: 120%;
+    padding: 7px;
+    padding-left: 25px;
+    padding-right: 25px;  
+}
+#myimg{
+    border-radius: 20%;
+    float: inline;
+    padding: 10px;
+    background-color: rgb(85, 26, 141);
+    height: 15%;
+    width: 15%;
+    margin: 10px;
+}
+#intro{
+    /* float: inline-start; */
+    line-height: 57px;
+    margin: auto;
+    margin-top: 90px;
+    font-size: 23px;
+    width: 80%;
+    /* background-color: rgb(12, 12, 12); */
+    border-radius: 5%;
+    padding: 10px;
+    padding-left: 15px;
+    text-align: center;
+}
+#options{
+    float: inline-end;
+    width: 20%;
+    background-color: rgb(12, 12, 12);
+    border-radius: 5%;
+    padding: 10px;
+    padding-left: 15px;
+}

@@ -1,0 +1,68 @@
+body{
+    margin: 0;
+    color: rgb(199, 181, 201);
+    background-color: rgb(50, 47, 49);
+}
+#headermessage{
+    background-color: rgb(20, 20, 20);
+    color: rgb(172, 94, 161);
+    display: flex;
+    margin: 0;
+    padding-top: 0.5%;
+    padding-bottom: 0.5%;
+    justify-content: center;
+}
+#headermessage a{
+    display: inline-block;
+    margin: auto;
+}
+#headermessage img{
+    display: block;
+    margin: auto;
+}
+#navbar{
+    overflow: hidden;
+    background-color: rgb(23, 22, 22);
+    margin-top: 1px;
+    width: 100%;
+}
+#navbar a{
+    float: right;
+    display: block;
+    color: rgb(206, 214, 214);
+    text-decoration: none;
+    font-size: 120%;
+    padding: 7px;  
+}
+.hobbies{
+    display: flex;
+    margin-top: 50px;
+    gap: 100px;
+    justify-content: center;
+}
+.hobby{
+    height: 300px;
+    width: 250px;
+    background-color: rgb(49, 90, 73);
+    margin-top: 20px;
+    border-radius: 10%;
+}
+.hobbies p{
+    font-size: 21px;
+    padding: 7px;
+    text-align: center;
+    background-color: black;
+    color: rgb(210, 219, 210);
+    margin: auto;
+    margin-top: 20px;
+    width: 70%;
+    /* border-radius: 7%; */
+}
+.hobbies img{
+    height: 160px;
+    width: 63%;
+    padding: 5px;
+    display: block;
+    margin: auto;
+    background-color: black;
+}

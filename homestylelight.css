@@ -1,0 +1,86 @@
+header{
+    margin: 0;
+}
+body{
+    margin: 0;
+    padding: 0;
+    color: rgb(49, 23, 52);
+    background-color: rgb(231, 192, 239);
+}
+#headermessage{
+    background-color: rgb(182, 156, 188);
+    color: rgb(70, 22, 63);
+    text-align: center;
+    padding-top: 0.5%;
+    padding-bottom: 0.5%;
+    font-size: 39px;
+    margin: 0;
+}
+#headermessage a{
+    display: inline-block;
+}
+#toggle{
+    height: 32px;
+    float: inline-end;
+    margin: 0;
+    padding: 0;
+}
+#toggle{
+    background-color: white;
+    border-radius: 20%;
+    float: inline-end;
+    margin-right: 5px;
+    width: 100px;
+    height: 46px;
+}
+#toggle img{
+    height: 31px;
+    width: 31px;
+    background-color: white;
+    margin-left: 5px;
+    margin-right: 5px;
+    display: inline-block;
+}
+#navbar{
+    overflow: hidden;
+    background-color: rgb(225, 195, 227);
+    margin-top: 1px;
+    list-style-type: none;
+    width: 100%;
+}
+#navbar a{
+    float: right;
+    display: block;
+    color: rgb(32, 32, 32);
+    text-decoration: none;
+    font-size: 120%;
+    padding: 7px;  
+}
+#myimg{
+    border-radius: 20%;
+    float: inline;
+    padding: 10px;
+    background-color: rgb(191, 164, 216);
+    height: 15%;
+    width: 15%;
+    margin: 10px;
+}
+#intro{
+    float: inline-start;
+    line-height: 40px;
+    margin: 10px;
+    font-size: 19px;
+    width: 55%;
+    background-color: rgb(247, 213, 245);
+    border-radius: 5%;
+    padding: 10px;
+    padding-left: 15px;
+}
+#options{
+    float: inline-end;
+    width: 20%;
+    background-color: rgb(247, 213, 245);
+    border-radius: 5%;
+    padding: 10px;
+    padding-left: 15px;
+}
